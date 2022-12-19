@@ -1,5 +1,5 @@
 ## Sprint 1 (05.12.2022 - 19.12.2022)
-[link]()
+[link](https://github.com/starperov-net/universal_flash_cards_chatbot/wiki/Sprint-1)
 
 ---
 

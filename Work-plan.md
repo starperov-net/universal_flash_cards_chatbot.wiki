@@ -8,5 +8,5 @@
 
 ---
 
-## Sprint 4 (30.12.2022 - 7.01.2023)
-[link]()
+## Sprint 3 (30.12.2022 - 7.01.2023)
+[link](https://github.com/starperov-net/universal_flash_cards_chatbot/wiki/Sprint-3)

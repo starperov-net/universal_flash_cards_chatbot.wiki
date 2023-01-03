@@ -22,6 +22,7 @@ ver. 1
 "Коли показувати"- не раніше зазначеного часу (інтервали описані від старту навчання - перший показ слова і внесення його для вивчення.)
 Ці покази вважаються пріоритетними.
 Тобто отбираються всі картки для яких (current_time - поточний час)
+```SQL
 select *
 from card
 where (
@@ -34,26 +35,31 @@ where (
 (memorizaton_level = 6 AND (card.last_date + 86400 sec) > current_time) OR
 )
 ORDER BY memorization_level, card.last_time 
+```
 
 Існує другий поток показів, який регулюється в залежності від repetition_level (0 - "найгірший рівень", "8" - "найкращій рівень")
 Це поле заповнюється 0 при заведенні картки.
 Перші сутки - 24 години (86400 секунд) після заведення слова воно не попадає в цей потік. 
 Потім - відбираються всі які є на повторенні, в першу чергу всі з найгіршим рівнем засвоєння і "найдавніші".
 З показником repetition_level = 8 в цей підзапит не попадають
+```SQL
 select *
 from card
 where (
 repetition_level in (0, 1, 2, 3, 4, 5, 6, 7) AND (card.last_date + 86400 sec) > current_time
 )
 ORDERED BY repetition_level, card.last_date
+```
 
 Третій потік карток - ті які були вже добре завчені, але пройшов досить довгий час від останнього контакту з ними
 
+```SQL
 from card
 where (
 repetition_level = 8 AND (card.last_date + 180 days) > current_time
 )
 ORDERED BY card.last_date
+```
 
 Результат всіх цих запитів об'єднується і сортується
 ORDERED BY memorization_stage, repetition_level, last_date

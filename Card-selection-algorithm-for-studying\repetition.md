@@ -1,5 +1,13 @@
 ver. 1
 
+---
+
+що використовував під час роботи:
+- [функції дати\часу\інтервалів у postgres](https://postgrespro.ru/docs/postgrespro/15/functions-datetime)
+- 
+
+---
+
 1. Для відношення Card, зміни:
     - замінити назву поля box_number на repetition_level (можливі значення 0, 1, 2, 3, 4, 5, 6, 7, 8). 
     - додати поле memorization_stage

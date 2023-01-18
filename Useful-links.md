@@ -1,1 +1,1 @@
-[опис API](https://tlgrm.ru/docs/bots/api)
+[опис Telegram Bot API](https://tlgrm.ru/docs/bots/api)

@@ -1,4 +1,4 @@
-settings
+settings - [діаграма тут](https://app.diagrams.net/#G1OH50M7rbs5HFasg8adryqqWdqf9PI-9v)
 - міграція БД для "умовного видалення" - add: user_context.active: bool = True (False - значить не використовується, перенесено в архів. Замість видалення.)
 - функція яка реалізує логіку
 - функція яка створює клавіатуру

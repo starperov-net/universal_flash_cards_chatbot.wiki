@@ -1,4 +1,4 @@
-1. Вебінар LinkedIn x goodjob: Прокачка профілю та Q&A 
+1. Вебінар LinkedIn x goodjob: Прокачка профілю та Q&A
 [https://youtu.be/76KZRYVetIY](https://youtu.be/76KZRYVetIY)
 Була присутня на вебінарі, багато води, по типу що це і для чого, та є і корисні таски
 

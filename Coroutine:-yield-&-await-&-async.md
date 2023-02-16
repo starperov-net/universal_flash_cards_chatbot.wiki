@@ -52,10 +52,11 @@ async - створює співпрограми, а await має можливі�
 <img src="https://user-images.githubusercontent.com/80200657/219360059-f6930275-09b8-4937-9445-0b8303e37d83.png" width=50% height=50%>
 
 Виведе:
-<img src="https://user-images.githubusercontent.com/80200657/219360219-445fadb9-4fbb-4344-ae6b-9de371f803e5.png" width=50% height=50%>
+<img src="https://user-images.githubusercontent.com/80200657/219360219-445fadb9-4fbb-4344-ae6b-9de371f803e5.png" width=30% height=30%>
 
 
 Ще один наглядний приклад роботи зі співпрограмами (на прикладі мови Kotlin)
+
 <img src="https://user-images.githubusercontent.com/80200657/219359384-508810ad-3708-442e-a3e5-6f449f7ac98f.png" width=50% height=50%>
 ***
 Опрацьована література (більш детальна інформація):

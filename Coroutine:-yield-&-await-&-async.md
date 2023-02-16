@@ -10,6 +10,7 @@
 
 На перший погляд, співпрограму можна порівняти з функцією, проте це не так.
 Функція виконується в основному потоці, а співпрограма - паралельно, що дає можливість програмісту користуватися даними, не витрачаючи окремо час на їх обрахунок.
+
 <img src="https://user-images.githubusercontent.com/80200657/219351086-5aa82df9-0196-47e7-a044-e0870c21a5a8.png" width=50% height=50%>
 
 Саме для співрограм створені поняття: _yield [jiːld], async [əˈsɪŋk], await [əˈweɪt]_ і тд.
@@ -36,16 +37,10 @@ async - створює співпрограми, а await має можливі�
 
 У випадку, коли async не задано, а дані треба отримати з awaitable object, використовують `join` - це означає, що виклики асинхронних функцій із області видимості top-рівня не можна чекати, і їх потрібно приєднати.
 Увага! Join не можна використовувати в асинхронних функціях! Інакше саме розуміння async ламається.
-Приклад:
-`async function get_raw(string $url): Awaitable<string> {
-  return await \HH\Asio\curl_exec($url);
-}
 
-<<__EntryPoint>>
-function join_main(): void {
-  $result = \HH\Asio\join(get_raw("http://www.example.com"));
-  \var_dump(\substr($result, 0, 10));
-}`
+Приклад:
+
+![image](https://user-images.githubusercontent.com/80200657/219360792-0ba703c4-efc7-495f-a60c-459d792f0dac.png)
 
 
 Заключення:
@@ -54,10 +49,10 @@ function join_main(): void {
 Доречі yield [jiːld] - символізує тимчасовий вихід.
 Якщо з правої сторони yield існує вираз, то генератор повертає його, якщо ні - поверне None.
 
-![image](https://user-images.githubusercontent.com/80200657/219360059-f6930275-09b8-4937-9445-0b8303e37d83.png)
+<img src="https://user-images.githubusercontent.com/80200657/219360059-f6930275-09b8-4937-9445-0b8303e37d83.png" width=50% height=50%>
 
 Виведе:
-![image](https://user-images.githubusercontent.com/80200657/219360219-445fadb9-4fbb-4344-ae6b-9de371f803e5.png)
+<img src="https://user-images.githubusercontent.com/80200657/219360219-445fadb9-4fbb-4344-ae6b-9de371f803e5.png" width=50% height=50%>
 
 
 Ще один наглядний приклад роботи зі співпрограмами (на прикладі мови Kotlin)

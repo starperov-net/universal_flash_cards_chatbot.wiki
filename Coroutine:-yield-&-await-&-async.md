@@ -58,6 +58,7 @@ async - створює співпрограми, а await має можливі�
 Ще один наглядний приклад роботи зі співпрограмами (на прикладі мови Kotlin)
 
 <img src="https://user-images.githubusercontent.com/80200657/219359384-508810ad-3708-442e-a3e5-6f449f7ac98f.png" width=50% height=50%>
+
 ***
 Опрацьована література (більш детальна інформація):
 1. [https://chsasank.com/digging-deep-into-async-await-python.html](https://chsasank.com/digging-deep-into-async-await-python.html)

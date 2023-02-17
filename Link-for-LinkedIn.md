@@ -4,3 +4,5 @@
 
 2. LINKEDIN LEARNING - курс про створення та ведення профілю від LinkedIn
 [https://www.linkedin.com/learning/learning-linkedin-2022](https://www.linkedin.com/learning/learning-linkedin-2022)
+
+3. Основні моменти на що треба звернути увагу при оформленні профілю LinkedIn (з прикладами) [https://www.youtube.com/watch?v=GMkCqMX_MzI](https://www.youtube.com/watch?v=GMkCqMX_MzI)

@@ -22,4 +22,10 @@ Before creating a PR you need to run (in the order given):
 ***
 ### PR without changing the code:
 1. Create a branch
-2. 
+2. Add a new comment to the task with the result as a link and/or description.
+3. Add an entry to the notes.md file at the root of the project: 
+- task number, 
+- task name, 
+- links to the task.
+4. Commit
+5. PR

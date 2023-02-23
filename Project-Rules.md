@@ -1,6 +1,5 @@
 ***
-### This project has a common commit format: 
-
+### Common commit format: 
 
 1. run `git commit -s`
 2. {#number_branch} **Initial commit**.         (on the first commit in the current branch) 
@@ -22,5 +21,5 @@ Before creating a PR you need to run (in the order given):
 
 ***
 ### PR without changing the code:
-1. Create branch
+1. Create a branch
 2. 

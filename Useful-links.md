@@ -25,3 +25,7 @@
 
 [посилання](http://osvita.ua/test/answers/87874/)
 
+# Тут матеріали по AWS - приклад
+
+[посилання](https://www.examtopics.com/exams/amazon/aws-certified-cloud-practitioner/view/)
+

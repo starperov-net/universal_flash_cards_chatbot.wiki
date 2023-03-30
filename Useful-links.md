@@ -19,3 +19,9 @@
 [https://www.linkedin.com/learning/learning-linkedin-2022](https://www.linkedin.com/learning/learning-linkedin-2022)
 
 3. Основні моменти на що треба звернути увагу при оформленні профілю LinkedIn (з прикладами) [https://www.youtube.com/watch?v=GMkCqMX_MzI](https://www.youtube.com/watch?v=GMkCqMX_MzI)
+
+***
+# Тут є структурований приклад завдань і відповідей для ЗНО, які можна відносно просто розпарсити і використати
+
+[посилання](http://osvita.ua/test/answers/87874/)
+
